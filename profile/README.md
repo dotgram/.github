@@ -20,6 +20,7 @@ The grammar is known at compile time, so the generated parser is ordinary C# in 
 | [DotGram.Web](https://www.nuget.org/packages/DotGram.Web) | URIs, JSON, HTTP headers, cookies, e-mail addresses, language tags and more |
 | [DotGram.Finance](https://www.nuget.org/packages/DotGram.Finance) | FIX protocol messages |
 | [DotGram.ExpressionLanguage](https://www.nuget.org/packages/DotGram.ExpressionLanguage) | a C#-like expression language compiled to expression trees |
+| [DotGram.QueryLanguage](https://github.com/dotgram/dotgram/tree/main/src/DotGram.QueryLanguage) | a closed query language for untrusted text, translated into the `IQueryable` your LINQ provider runs (not on NuGet yet) |
 
 ### Start here
 
